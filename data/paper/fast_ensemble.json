@@ -6965,6 +6965,56 @@
           "reason": "signal +16% \u2192 holding long $92 (within band)"
         }
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "equity": 2650.892937073523,
+      "cash": 2561.819681402447,
+      "invested": 89.07325567107631,
+      "weights": {
+        "BTC-USD": 0.0,
+        "ETH-USD": 0.0,
+        "SOL-USD": 0.0
+      },
+      "prices": {
+        "BTC-USD": 53000.0,
+        "ETH-USD": 1611.22,
+        "SOL-USD": 69.21
+      },
+      "trades": 0,
+      "funding": 0.0,
+      "legs": [
+        {
+          "asset": "BTC-USD",
+          "signal": 0.0,
+          "target_w": 0.0,
+          "action": "hold",
+          "traded_usd": 0.0,
+          "price": 53000.0,
+          "held_usd": 0.0,
+          "reason": "no uptrend (signal 0%) \u2192 in cash"
+        },
+        {
+          "asset": "ETH-USD",
+          "signal": 0.0,
+          "target_w": 0.0,
+          "action": "hold",
+          "traded_usd": 0.0,
+          "price": 1611.22,
+          "held_usd": 0.0,
+          "reason": "no uptrend (signal 0%) \u2192 in cash"
+        },
+        {
+          "asset": "SOL-USD",
+          "signal": 0.0,
+          "target_w": 0.0,
+          "action": "hold",
+          "traded_usd": 0.0,
+          "price": 69.21,
+          "held_usd": 89.07325567107631,
+          "reason": "signal +0% \u2192 holding long $89 (within band)"
+        }
+      ]
     }
   ]
 }
