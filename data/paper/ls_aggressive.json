@@ -9,10 +9,10 @@
     "SOL-USD"
   ],
   "start_equity": 2500.0,
-  "cash": 4038.7120256873236,
+  "cash": 4189.125061701501,
   "units": {
     "BTC-USD": -0.011765344467493808,
-    "ETH-USD": -0.32528975763250434,
+    "ETH-USD": -0.4330626423027213,
     "SOL-USD": -7.205411229221834
   },
   "history": [
@@ -7013,6 +7013,56 @@
           "price": 69.21,
           "held_usd": -498.6865111744431,
           "reason": "signal -75% \u2192 holding short $499 (within band)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "equity": 2636.32529895104,
+      "cash": 4189.125061701501,
+      "invested": -1552.7997627504608,
+      "weights": {
+        "BTC-USD": -0.21139699424707584,
+        "ETH-USD": -0.2313467999078779,
+        "SOL-USD": -0.19260232108852865
+      },
+      "prices": {
+        "BTC-USD": 44837.32,
+        "ETH-USD": 1409.13,
+        "SOL-USD": 57.6
+      },
+      "trades": 1,
+      "funding": 0.4658399288251382,
+      "legs": [
+        {
+          "asset": "BTC-USD",
+          "signal": -0.6341909827412275,
+          "target_w": -0.21139699424707584,
+          "action": "hold",
+          "traded_usd": 0.0,
+          "price": 44837.32,
+          "held_usd": -527.5265147992494,
+          "reason": "signal -63% \u2192 holding short $528 (within band)"
+        },
+        {
+          "asset": "ETH-USD",
+          "signal": -0.6940403997236337,
+          "target_w": -0.2313467999078779,
+          "action": "short",
+          "traded_usd": -151.86600497534283,
+          "price": 1409.13,
+          "held_usd": -610.2415611480337,
+          "reason": "downtrend, signal -69% \u2192 shorted $152"
+        },
+        {
+          "asset": "SOL-USD",
+          "signal": -0.577806963265586,
+          "target_w": -0.19260232108852865,
+          "action": "hold",
+          "traded_usd": 0.0,
+          "price": 57.6,
+          "held_usd": -415.03168680317765,
+          "reason": "signal -58% \u2192 holding short $415 (within band)"
         }
       ]
     }
