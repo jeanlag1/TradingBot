@@ -16745,6 +16745,116 @@
           "reason": "momentum -26% (no uptrend) \u2192 not held"
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "equity": 1856.5885117460962,
+      "cash": 1856.5885117460962,
+      "invested": -8.29345481179189e-14,
+      "weights": {
+        "BTC-USD": 0.0,
+        "ETH-USD": 0.0,
+        "SOL-USD": 0.0,
+        "XRP-USD": 0.0,
+        "DOGE-USD": 0.0,
+        "LINK-USD": 0.0,
+        "ADA-USD": 0.0,
+        "AVAX-USD": 0.0
+      },
+      "prices": {
+        "BTC-USD": 44954.78,
+        "ETH-USD": 1400.8,
+        "SOL-USD": 55.49,
+        "XRP-USD": 0.7468,
+        "DOGE-USD": 0.0451,
+        "LINK-USD": 7.355,
+        "ADA-USD": 0.12354,
+        "AVAX-USD": 5.836
+      },
+      "trades": 0,
+      "funding": 2.4880364435375666e-17,
+      "legs": [
+        {
+          "asset": "BTC-USD",
+          "signal": -0.44414518991273444,
+          "target_w": 0.0,
+          "action": "hold",
+          "traded_usd": 0.0,
+          "price": 44954.78,
+          "held_usd": 0.0,
+          "reason": "momentum -44% (no uptrend) \u2192 not held"
+        },
+        {
+          "asset": "ETH-USD",
+          "signal": -0.4635704274433816,
+          "target_w": 0.0,
+          "action": "hold",
+          "traded_usd": 0.0,
+          "price": 1400.8,
+          "held_usd": 0.0,
+          "reason": "momentum -46% (no uptrend) \u2192 not held"
+        },
+        {
+          "asset": "SOL-USD",
+          "signal": -0.5076308784383319,
+          "target_w": 0.0,
+          "action": "hold",
+          "traded_usd": 0.0,
+          "price": 55.49,
+          "held_usd": 0.0,
+          "reason": "momentum -51% (no uptrend) \u2192 not held"
+        },
+        {
+          "asset": "XRP-USD",
+          "signal": -0.4650429799426934,
+          "target_w": 0.0,
+          "action": "hold",
+          "traded_usd": 0.0,
+          "price": 0.7468,
+          "held_usd": 0.0,
+          "reason": "momentum -47% (no uptrend) \u2192 not held"
+        },
+        {
+          "asset": "DOGE-USD",
+          "signal": -0.4843946495941466,
+          "target_w": 0.0,
+          "action": "hold",
+          "traded_usd": 0.0,
+          "price": 0.0451,
+          "held_usd": 0.0,
+          "reason": "momentum -48% (no uptrend) \u2192 not held"
+        },
+        {
+          "asset": "LINK-USD",
+          "signal": -0.3984132177327008,
+          "target_w": 0.0,
+          "action": "hold",
+          "traded_usd": 0.0,
+          "price": 7.355,
+          "held_usd": 0.0,
+          "reason": "momentum -40% (no uptrend) \u2192 not held"
+        },
+        {
+          "asset": "ADA-USD",
+          "signal": -0.44946524064171123,
+          "target_w": 0.0,
+          "action": "hold",
+          "traded_usd": 0.0,
+          "price": 0.12354,
+          "held_usd": 0.0,
+          "reason": "momentum -45% (no uptrend) \u2192 not held"
+        },
+        {
+          "asset": "AVAX-USD",
+          "signal": -0.28872638634978665,
+          "target_w": 0.0,
+          "action": "hold",
+          "traded_usd": 0.0,
+          "price": 5.836,
+          "held_usd": -8.29345481179189e-14,
+          "reason": "momentum -29% (no uptrend) \u2192 not held"
+        }
+      ]
     }
   ]
 }
