@@ -9,11 +9,11 @@
     "SOL-USD"
   ],
   "start_equity": 2500.0,
-  "cash": 2561.819681402447,
+  "cash": 1977.8392883190531,
   "units": {
-    "BTC-USD": 0.0,
-    "ETH-USD": 0.0,
-    "SOL-USD": 1.2869997929645474
+    "BTC-USD": 0.004291705974308516,
+    "ETH-USD": 0.15153079791914414,
+    "SOL-USD": 3.6743785557841067
   },
   "history": [
     {
@@ -7963,6 +7963,56 @@
           "price": 58.3,
           "held_usd": 75.03208792983311,
           "reason": "signal +12% \u2192 holding long $75 (within band)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "equity": 2634.6376803584267,
+      "cash": 1977.8392883190531,
+      "invested": 656.7983920393734,
+      "weights": {
+        "BTC-USD": 0.07751797413484252,
+        "ETH-USD": 0.08854275325606414,
+        "SOL-USD": 0.08287656106985299
+      },
+      "prices": {
+        "BTC-USD": 47655.67,
+        "ETH-USD": 1541.68,
+        "SOL-USD": 59.51
+      },
+      "trades": 3,
+      "funding": 0.0,
+      "legs": [
+        {
+          "asset": "BTC-USD",
+          "signal": 0.23255392240452757,
+          "target_w": 0.07751797413484252,
+          "action": "buy",
+          "traded_usd": 204.5241236486751,
+          "price": 47655.67,
+          "held_usd": 204.5241236486751,
+          "reason": "signal +23% \u2192 bought $205"
+        },
+        {
+          "asset": "ETH-USD",
+          "signal": 0.26562825976819243,
+          "target_w": 0.08854275325606414,
+          "action": "buy",
+          "traded_usd": 233.61200053598617,
+          "price": 1541.68,
+          "held_usd": 233.61200053598614,
+          "reason": "signal +27% \u2192 bought $234"
+        },
+        {
+          "asset": "SOL-USD",
+          "signal": 0.24862968320955897,
+          "target_w": 0.08287656106985299,
+          "action": "buy",
+          "traded_usd": 142.07291017539197,
+          "price": 59.51,
+          "held_usd": 218.66226785471218,
+          "reason": "signal +25% \u2192 bought $142"
         }
       ]
     }
