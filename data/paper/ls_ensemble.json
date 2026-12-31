@@ -9,9 +9,9 @@
     "SOL-USD"
   ],
   "start_equity": 2500.0,
-  "cash": 3663.2802418239758,
+  "cash": 3518.702243915092,
   "units": {
-    "BTC-USD": -0.00823388029887124,
+    "BTC-USD": -0.005433949491042475,
     "ETH-USD": -0.2272092869863329,
     "SOL-USD": -6.042897045293959
   },
@@ -8313,6 +8313,56 @@
           "price": 60.27,
           "held_usd": -364.2054049198669,
           "reason": "signal -37% \u2192 holding short $364 (within band)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "equity": 2495.279258567481,
+      "cash": 3518.702243915092,
+      "invested": -1023.4229853476108,
+      "weights": {
+        "BTC-USD": -0.1114291387159347,
+        "ETH-USD": -0.12770495341081656,
+        "SOL-USD": -0.12267529481115148
+      },
+      "prices": {
+        "BTC-USD": 51193.86,
+        "ETH-USD": 1650.15,
+        "SOL-USD": 61.28
+      },
+      "trades": 1,
+      "funding": 0.3070268956042832,
+      "legs": [
+        {
+          "asset": "BTC-USD",
+          "signal": -0.3342874161478041,
+          "target_w": -0.1114291387159347,
+          "action": "buy",
+          "traded_usd": 143.33926578567264,
+          "price": 51193.86,
+          "held_usd": -278.18484949149973,
+          "reason": "signal -33% \u2192 bought $143"
+        },
+        {
+          "asset": "ETH-USD",
+          "signal": -0.3831148602324497,
+          "target_w": -0.12770495341081656,
+          "action": "hold",
+          "traded_usd": 0.0,
+          "price": 1650.15,
+          "held_usd": -374.92940492049723,
+          "reason": "signal -38% \u2192 holding short $375 (within band)"
+        },
+        {
+          "asset": "SOL-USD",
+          "signal": -0.36802588443345446,
+          "target_w": -0.12267529481115148,
+          "action": "hold",
+          "traded_usd": 0.0,
+          "price": 61.28,
+          "held_usd": -370.3087309356138,
+          "reason": "signal -37% \u2192 holding short $370 (within band)"
         }
       ]
     }
