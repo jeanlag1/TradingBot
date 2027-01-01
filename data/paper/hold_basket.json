@@ -8365,6 +8365,56 @@
           "reason": "signal +100% \u2192 holding long $681 (within band)"
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "equity": 2020.4610066464513,
+      "cash": -16.249999999999773,
+      "invested": 2036.711006646451,
+      "weights": {
+        "BTC-USD": 0.3333333333333333,
+        "ETH-USD": 0.3333333333333333,
+        "SOL-USD": 0.3333333333333333
+      },
+      "prices": {
+        "BTC-USD": 49336.72,
+        "ETH-USD": 1602.0,
+        "SOL-USD": 60.11
+      },
+      "trades": 0,
+      "funding": 0.0,
+      "legs": [
+        {
+          "asset": "BTC-USD",
+          "signal": 1.0,
+          "target_w": 0.3333333333333333,
+          "action": "hold",
+          "traded_usd": 0.0,
+          "price": 49336.72,
+          "held_usd": 643.4709571060401,
+          "reason": "signal +100% \u2192 holding long $643 (within band)"
+        },
+        {
+          "asset": "ETH-USD",
+          "signal": 1.0,
+          "target_w": 0.3333333333333333,
+          "action": "hold",
+          "traded_usd": 0.0,
+          "price": 1602.0,
+          "held_usd": 725.173009440829,
+          "reason": "signal +100% \u2192 holding long $725 (within band)"
+        },
+        {
+          "asset": "SOL-USD",
+          "signal": 1.0,
+          "target_w": 0.3333333333333333,
+          "action": "hold",
+          "traded_usd": 0.0,
+          "price": 60.11,
+          "held_usd": 668.0670400995821,
+          "reason": "signal +100% \u2192 holding long $668 (within band)"
+        }
+      ]
     }
   ]
 }
